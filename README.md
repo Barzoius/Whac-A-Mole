@@ -5,6 +5,8 @@ The arcade game Whac-A-Mole in AR. -->
 
  The arcade game Whac-A-Mole in AR.
 
+ Demo can be checked here: https://www.youtube.com/shorts/rZUeHlvuj30
+
 -------------------------------
 <img src="Assets/images/pic1.jpeg" alt="Framework Diagram" style="width:100%;">
 
